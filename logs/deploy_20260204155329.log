@@ -1,0 +1,33 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260204155329
+用户名: WIN-UCMR0VONNKT\Administrator
+RunAs 用户: WIN-UCMR0VONNKT\Administrator
+配置名称: 
+计算机: WIN-UCMR0VONNKT (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -Command if((Get-ExecutionPolicy ) -ne 'AllSigned') { Set-ExecutionPolicy -Scope Process Bypass }; & 'E:\play\test_01\PersonalityEngine\deploy.ps1'
+进程 ID: 16232
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+已启动脚本，输出文件为 E:\play\test_01\PersonalityEngine\logs\deploy_20260204155329.log
+=== PersonalityEngine 全栈部署 ===
+开始时间: 02/04/2026 15:53:29
+&#128640; 正在启动 Ollama 服务...
+&#128640; 正在启动 Ollama 服务...
+
+&#10004; Ollama 服务启动成功
+&#128640; 正在启动 Web API 服务...
+&#128640; API 服务已启动
+&#128269; 正在监控服务状态...
+&#10004; 所有服务运行正常
+&#10004; 所有服务已就绪!
+访问地址:
+• Web界面: http://localhost:5000
+• Ollama API: http://localhost:11434

@@ -1,0 +1,26 @@
+{
+  "traits": {
+    "extroversion": 0.7,
+    "agreeableness": 0.8,
+    "conscientiousness": 0.6,
+    "neuroticism": 0.4
+  },
+  "styles": {
+    "formal": {
+      "tone": "professional",
+      "vocabulary": "formal"
+    },
+    "casual": {
+      "tone": "relaxed",
+      "vocabulary": "informal"
+    },
+    "friendly": {
+      "tone": "warm",
+      "vocabulary": "approachable"
+    },
+    "professional": {
+      "tone": "authoritative", 
+      "vocabulary": "precise"
+    }
+  }
+}

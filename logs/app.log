@@ -1,0 +1,40 @@
+14:27:47 -     INFO - 数据库初始化完成
+14:33:02 -     INFO - 启动PersonalityEngine服务...
+14:33:03 -     INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.111:5000
+14:33:03 -     INFO - [33mPress CTRL+C to quit[0m
+14:33:06 -    ERROR - Ollama连接失败: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+14:33:06 - CRITICAL - 无法连接到Ollama服务
+14:33:06 -    ERROR - 组件初始化失败: Ollama服务不可用
+14:33:59 -     INFO - 启动PersonalityEngine服务...
+14:34:00 -     INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.111:5000
+14:34:00 -     INFO - [33mPress CTRL+C to quit[0m
+14:34:03 -    ERROR - Ollama连接失败: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+14:34:03 - CRITICAL - 无法连接到Ollama服务
+14:34:03 -    ERROR - 组件初始化失败: Ollama服务不可用
+14:51:46 -     INFO - 启动PersonalityEngine服务...
+14:51:47 -     INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.111:5000
+14:51:47 -     INFO - [33mPress CTRL+C to quit[0m
+14:51:48 -     INFO - 127.0.0.1 - - [04/Feb/2026 14:51:48] "GET /health HTTP/1.1" 200 -
+14:51:49 -     INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+14:51:49 -     INFO - 模型 deepseek-r1:7b 未找到，正在拉取...
+14:51:49 -     INFO - HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+14:51:49 -     INFO - 下载进度: pulling manifest
+14:51:51 -     INFO - 下载进度: pulling 96c415656d37
+14:51:51 -     INFO - 下载进度: pulling c5ad996bda6e
+14:51:51 -     INFO - 下载进度: pulling 6e4c38e1172f
+14:51:51 -     INFO - 下载进度: pulling f4d24e9138dd
+14:51:51 -     INFO - 下载进度: pulling 40fb844194b2
+14:51:51 -     INFO - 下载进度: verifying sha256 digest
+14:51:51 -     INFO - 下载进度: writing manifest
+14:51:51 -     INFO - 下载进度: success
+14:51:51 - CRITICAL - 无法连接到Ollama服务
+14:51:51 -    ERROR - 组件初始化失败: Ollama服务不可用
